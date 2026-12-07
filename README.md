@@ -35,7 +35,7 @@ Data preprocessing pipelines with NumPy and pandas (missing values, outliers, sc
 
 ## 🌐 Web projects
 
-- **Laravel learning platform** (Laravel 9, Vue 3, Inertia.js, Pinia, MySQL): e-learning platform with role-based access, enrollment, certificates, multilingual support and admin dashboards. 46 unit/feature tests, all passing.
+- **[Laravel learning platform]** (Laravel 9, Vue 3, Inertia.js, Pinia, MySQL): e-learning platform with role-based access, enrollment, certificates, multilingual support and admin dashboards. 46 unit/feature tests, all passing.
 - **[Roaia Tech landing page](https://github.com/RoaiaTech/Roia-website)** (React, Vite, Tailwind CSS): bilingual RTL/LTR site with dark/light mode, animations and a serverless contact form.
 - **[E-commerce React app](https://github.com/Rama1972001/react-final-pro-gazasky)** (React, React Router, Context API): shopping app with cart, filtering, and code-splitting with lazy loading.
 
@@ -43,11 +43,16 @@ Data preprocessing pipelines with NumPy and pandas (missing values, outliers, sc
 
 ## 🛠️ Skills
 
-**Machine learning:** Python · PyTorch · TensorFlow · scikit-learn · OpenCV · YOLOv9 · ByteTrack · NumPy · pandas · Matplotlib
+**Machine learning:** Python · PyTorch · TensorFlow · scikit-learn · OpenCV · YOLOv9 · ByteTrack · NumPy · pandas · Matplotlib 
+
 **Web:** React · Vue 3 · Pinia · Inertia.js · Laravel · Tailwind CSS · Bootstrap · JavaScript · REST APIs · MySQL
+
 **Cybersecurity:** SIEM (Security Onion) · IDS/IPS · vulnerability assessment · incident response · OWASP · CIS Controls · X-Road
+
 **Hardware verification:** Verilog · SystemVerilog · testbenches · waveform analysis
+
 **Languages:** Python · Java · C · JavaScript · SystemVerilog
+
 **Workflow:** Git · Linux · Agile · Claude Code · GitHub Copilot
 
 ## 📜 Certifications
@@ -59,6 +64,7 @@ Data preprocessing pipelines with NumPy and pandas (missing values, outliers, sc
 ## 🎓 Education
 
 **B.Sc. Computer Engineering**, Birzeit University (2019 – 2024)
+
 **Erasmus+ eStartup Academy**, Universität Siegen, Germany (Summer 2024)
 
 ## 📫 Contact
