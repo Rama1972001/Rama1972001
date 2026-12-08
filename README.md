@@ -30,14 +30,14 @@ Data preprocessing pipelines with NumPy and pandas (missing values, outliers, sc
 ## 🔬 Machine learning projects
 
 - **[Vehicle counting with YOLOv9 + ByteTrack](https://drive.google.com/drive/folders/1oMbtVcedJFhikTQ-0yGgBYRb3mAf4Lun?usp=sharing)**: graduation project. Fine-tuned YOLOv9 on a custom annotated dataset with multi-object tracking. 80% precision, mAP50 0.671.
-- **[Arabic handwritten character recognition](https://github.com/Rama1972001/Computer-Vision)**: CNN classifiers with a preprocessing pipeline and hyperparameter tuning.
-- **[COVID-19 outcome prediction](https://github.com/Rama1972001/Machine-Learning-and-Data-Science-Final-Project)**: end-to-end ML pipeline benchmarking Random Forest, SVM, KNN and Logistic Regression.
+- **[Arabic handwritten character recognition](https://github.com/Rama1972001/arabic-handwriting-recognition-cnn)**: CNN classifiers with a preprocessing pipeline and hyperparameter tuning.
+- **[COVID-19 outcome prediction](https://github.com/Rama1972001/covid19-outcome-prediction)**: end-to-end ML pipeline benchmarking Random Forest, SVM, KNN and Logistic Regression.
 
 ## 🌐 Web projects
 
 - **Laravel learning platform** (private repo · Laravel 9, Vue 3, Inertia.js, Pinia, MySQL): e-learning platform with role-based access, enrollment, certificates, multilingual support and admin dashboards. 46 unit/feature tests, all passing.
 - **Roaia Tech landing page** (private repo · React, Vite, Tailwind CSS): bilingual RTL/LTR site with dark/light mode, animations and a serverless contact form.
-- **[E-commerce React app](https://github.com/Rama1972001/react-final-pro-gazasky)** (React, React Router, Context API): shopping app with cart, filtering, and code-splitting with lazy loading.
+- **[E-commerce React app](https://github.com/Rama1972001/react-ecommerce-store)** (React, React Router, Context API): shopping app with cart, filtering, and code-splitting with lazy loading.
 
 ---
 
