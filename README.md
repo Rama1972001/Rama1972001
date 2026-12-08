@@ -36,7 +36,7 @@ Data preprocessing pipelines with NumPy and pandas (missing values, outliers, sc
 ## 🌐 Web projects
 
 - **Laravel learning platform** (private repo · Laravel 9, Vue 3, Inertia.js, Pinia, MySQL): e-learning platform with role-based access, enrollment, certificates, multilingual support and admin dashboards. 46 unit/feature tests, all passing.
-- **[Roaia Tech landing page](https://github.com/RoaiaTech/Roia-website)** (React, Vite, Tailwind CSS): bilingual RTL/LTR site with dark/light mode, animations and a serverless contact form.
+- **Roaia Tech landing page** (private repo · React, Vite, Tailwind CSS): bilingual RTL/LTR site with dark/light mode, animations and a serverless contact form.
 - **[E-commerce React app](https://github.com/Rama1972001/react-final-pro-gazasky)** (React, React Router, Context API): shopping app with cart, filtering, and code-splitting with lazy loading.
 
 ---
