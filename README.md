@@ -80,4 +80,4 @@ Data preprocessing pipelines with NumPy and pandas (missing values, outliers, sc
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/rama-alaqra-627474217/) · engrama1972001@gmail.com · Windsor, ON, Canada
+[LinkedIn](https://www.linkedin.com/in/rama-alaqra-627474217/) · aqra.rama27@gmail.com · Windsor, ON, Canada
