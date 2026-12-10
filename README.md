@@ -41,6 +41,17 @@ Data preprocessing pipelines with NumPy and pandas (missing values, outliers, sc
 
 ---
 
+## 🚀 Live demos
+
+- [E-commerce React app](https://react-final-pro-gazasky.vercel.app) · React, React Router, Context API
+- [Weather app](https://react-weather-app-omega-wheat.vercel.app) · React, OpenWeatherMap API
+- [To-do app](https://react-todo-app-coral-xi.vercel.app) · React
+- [Restaurant website](https://rama-alaqra.github.io/responsive-restaurant-website/) · HTML, CSS, media queries
+- [Portfolio page](https://rama-alaqra.github.io/simple-portfolio-html-css-js/try2/) · HTML, CSS, JavaScript
+- [Number guessing game](https://guess-number-created-by-rama1092022.netlify.app) · JavaScript
+
+---
+
 ## 🛠️ Skills
 
 **Machine learning:** Python · PyTorch · TensorFlow · scikit-learn · OpenCV · YOLOv9 · ByteTrack · NumPy · pandas · Matplotlib 
