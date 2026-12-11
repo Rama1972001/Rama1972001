@@ -7,9 +7,6 @@ I work across **machine learning**, **full-stack web development**, **cybersecur
 
 ## 💼 Experience
 
-**Freelance Software Developer** · Roaia Tech (remote, Kuala Lumpur) · *Dec 2024 – Present*
-Build and maintain responsive web applications and landing pages for international clients with React, Vue.js, Laravel, Tailwind CSS and MySQL. Design database schemas, integrate front ends with backend APIs, and test and debug features in a remote Agile team.
-
 **Cybersecurity Analyst Intern** · National Cyber Security (NCS), Ramallah · *May 2024 – Nov 2024*
 SIEM-based security monitoring, threat detection and incident response. Configured secure data exchange with X-Road (Central Server and Security Server administration). Covered application, network, cloud and IoT security and risk management.
 
