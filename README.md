@@ -13,13 +13,10 @@ SIEM-based security monitoring, threat detection and incident response. Configur
 **Design Verification Intern** · Exalt Technologies, Ramallah · *Aug 2023 – Sep 2023* · [Certificate](https://drive.google.com/file/d/18eSkU1P2VDCWnDyQm2gbm2gNHxAHCax1/view?usp=sharing)
 Developed and verified digital designs and testbenches in Verilog/SystemVerilog (counters, comparators, serial adders, FSMs, PISO/SIPO shift registers), analyzed waveforms to find defects, and built a mailbox-based verification system.
 
-**React.js Developer Intern** · Gaza Sky Geeks, Nablus · *Sep 2022 – Dec 2022* · [Certificate](https://drive.google.com/file/d/1PT7ri7WxHAQXSBJ1fAw6PbSRYilUpPo5/view)
-Advanced JavaScript and React: hooks, lifecycle methods, forms, and state management with Context API.
 
-**Front-End Developer Intern** · Knowledge Academy (online) · *Jul 2022 – May 2023*
-Built and deployed mini-projects with HTML, CSS, JavaScript, jQuery, Bootstrap and React.
 
-**AI & Machine Learning Intern** · The Hope International Company (online) · *May 2022 – Sep 2022* · [Certificate](https://drive.google.com/file/d/1y1stZotVxIyyfENfeS1WeYjza44jJg4-/view?usp=share_link)
+
+**AI & Machine Learning Course** · The Hope International Company (online) · *May 2022 – Sep 2022* · [Certificate](https://drive.google.com/file/d/1y1stZotVxIyyfENfeS1WeYjza44jJg4-/view?usp=share_link)
 Data preprocessing pipelines with NumPy and pandas (missing values, outliers, scaling, encoding), plus regression, classification and clustering models.
 
 ---
@@ -34,7 +31,7 @@ Data preprocessing pipelines with NumPy and pandas (missing values, outliers, sc
 ## 🌐 Web projects
 
 - **Laravel learning platform** (private repo · Laravel 9, Vue 3, Inertia.js, Pinia, MySQL): e-learning platform with role-based access, enrollment, certificates, multilingual support and admin dashboards. 46 unit/feature tests, all passing.
-- **Roaia Tech landing page** (private repo · React, Vite, Tailwind CSS): bilingual RTL/LTR site with dark/light mode, animations and a serverless contact form.
+
 - **[E-commerce React app](https://github.com/rama-alaqra/react-ecommerce-store)** (React, React Router, Context API): shopping app with cart, filtering, and code-splitting with lazy loading.
 
 ---
@@ -48,7 +45,6 @@ Data preprocessing pipelines with NumPy and pandas (missing values, outliers, sc
 - [Weather app](https://react-weather-app-omega-wheat.vercel.app) · React, OpenWeatherMap API
 - [To-do app](https://react-todo-app-coral-xi.vercel.app) · React
 - [Restaurant website](https://rama-alaqra.github.io/responsive-restaurant-website/) · HTML, CSS, media queries
-- [Portfolio page](https://rama-alaqra.github.io/) · HTML, CSS, JavaScript
 - [Number guessing game](https://guess-number-created-by-rama1092022.netlify.app) · JavaScript
 
 ---
