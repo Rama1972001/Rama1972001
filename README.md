@@ -32,7 +32,7 @@ Data preprocessing pipelines with NumPy and pandas (missing values, outliers, sc
 - **[Vehicle counting with YOLOv9 + ByteTrack](https://drive.google.com/drive/folders/1oMbtVcedJFhikTQ-0yGgBYRb3mAf4Lun?usp=sharing)**: graduation project. Fine-tuned YOLOv9 on a custom annotated dataset with multi-object tracking. 80% precision, mAP50 0.671.
 - **[Arabic handwritten character recognition](https://github.com/rama-alaqra/arabic-handwriting-recognition-cnn)** · [Live demo](https://rama-alaqra.github.io/arabic-handwriting-recognition-cnn/): custom CNNs, AlexNet and transfer learning on 28 Arabic letters, up to 96.22% test accuracy. In the demo, you draw a letter and a CNN recognises it in the browser.
 - **[Fuel economy regression](https://github.com/rama-alaqra/Machine-Learning-and-Data-Science)** · [Live demo](https://rama-alaqra.github.io/Machine-Learning-and-Data-Science/): data cleaning, skewness and correlation analysis on 398 cars, then linear, logarithmic and quadratic regression with the normal equation and gradient descent from scratch.
-- **[COVID-19 outcome prediction](https://github.com/rama-alaqra/covid19-outcome-prediction)**: end-to-end ML pipeline benchmarking Random Forest, SVM, KNN and Logistic Regression.
+- **[COVID-19 outcome prediction](https://github.com/rama-alaqra/covid19-outcome-prediction)** · [Live demo](https://rama-alaqra.github.io/covid19-outcome-prediction/): end-to-end ML pipeline on a 5,434-person symptom survey, benchmarking KNN, logistic regression, and grid-searched random forest and SVM (up to 92.7% test accuracy, 0.95 ROC-AUC).
 
 ## 🌐 Web projects
 
@@ -46,6 +46,7 @@ Data preprocessing pipelines with NumPy and pandas (missing values, outliers, sc
 
 - [Arabic handwriting recognition](https://rama-alaqra.github.io/arabic-handwriting-recognition-cnn/) · CNN running in the browser, trained with Python
 - [Fuel economy regression lab](https://rama-alaqra.github.io/Machine-Learning-and-Data-Science/) · Python, NumPy, scikit-learn, interactive charts
+- [COVID-19 model comparison](https://rama-alaqra.github.io/covid19-outcome-prediction/) · scikit-learn, interactive ROC and confusion matrices
 - [E-commerce React app](https://react-final-pro-gazasky.vercel.app) · React, React Router, Context API
 - [Weather app](https://react-weather-app-omega-wheat.vercel.app) · React, OpenWeatherMap API
 - [To-do app](https://react-todo-app-coral-xi.vercel.app) · React
